@@ -1,6 +1,6 @@
-# source-cli (MVP)
+# src-cli (MVP)
 
-`source-cli` loads `.env` files by profile and runs commands with the resolved environment.
+`src-cli` loads `.env` files by profile and runs commands with the resolved environment.
 
 ## Resolution order (later overrides earlier)
 
@@ -18,4 +18,4 @@ Missing files are allowed (use `validate --strict` to enforce).
 
 Run a command with `dev` profile:
 ```bash
-source run dev -- npm start```
+src run dev -- npm start```

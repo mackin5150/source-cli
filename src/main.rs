@@ -7,7 +7,7 @@ use std::process::{Command, ExitCode};
 mod envfiles;
 
 #[derive(Parser, Debug)]
-#[command(name = "source", version, about = "source-cli: profile-based .env loader and command runner")]
+#[command(name = "src", version, about = "source-cli: profile-based .env loader and command runner")]
 struct Cli {
     /// Project directory (defaults to current dir)
     #[arg(long, global = true)]

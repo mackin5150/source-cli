@@ -8,7 +8,7 @@ repository = "https://example.com/your/source-cli"
 readme = "README.md"
 
 [[bin]]
-name = "source"
+name = "src"
 path = "src/main.rs"
 
 [dependencies]
