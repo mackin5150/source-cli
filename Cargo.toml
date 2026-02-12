@@ -1,0 +1,21 @@
+[package]
+name = "source-cli"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "source-cli: profile-based .env loader and command runner"
+repository = "https://example.com/your/source-cli"
+readme = "README.md"
+
+[[bin]]
+name = "source"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+dotenvy = "0.15"
+
+[dev-dependencies]
+pretty_assertions = "1"
+tempfile = "3"
